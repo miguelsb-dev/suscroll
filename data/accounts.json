@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "id": "u7c10481a6a91a663",
+      "username": "demo",
+      "passwordSalt": "",
+      "passwordHash": ""
+    }
+  ]
+}

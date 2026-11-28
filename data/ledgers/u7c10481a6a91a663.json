@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "settings": {
+    "alertDays": 30,
+    "timeZone": "Europe/Madrid",
+    "rates": {
+      "USD": 0.92,
+      "GBP": 1.16
+    },
+    "monthBudgetCents": 90000,
+    "yearBudgetCents": null,
+    "defaultCurrency": "EUR",
+    "profile": {
+      "name": "",
+      "phone": "",
+      "email": "",
+      "city": ""
+    }
+  },
+  "categories": [
+    {
+      "id": "cat-streaming",
+      "name": "Streaming",
+      "color": "#8c3a2f"
+    },
+    {
+      "id": "cat-musica",
+      "name": "Música",
+      "color": "#6b3f69"
+    },
+    {
+      "id": "cat-telefono",
+      "name": "Teléfono e internet",
+      "color": "#2f4f6f"
+    },
+    {
+      "id": "cat-hogar",
+      "name": "Hogar",
+      "color": "#6b5344"
+    },
+    {
+      "id": "cat-software",
+      "name": "Software",
+      "color": "#3f5c45"
+    },
+    {
+      "id": "cat-salud",
+      "name": "Salud",
+      "color": "#7a4a4a"
+    },
+    {
+      "id": "cat-otros",
+      "name": "Otros",
+      "color": "#57534e"
+    },
+    {
+      "id": "5c785514-a16c-4359-acfa-120026b4db58",
+      "name": "Comida",
+      "color": "#8a5a2b"
+    },
+    {
+      "id": "4e9d4f94-5e82-44ba-950d-26ba5f6fdcc4",
+      "name": "Ocio",
+      "color": "#6b3f69"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "682d3d34-533a-4f63-bedb-a50e0bb03325",
+      "name": "Amazon Prime",
+      "provider": "Amazon",
+      "categoryId": "cat-otros",
+      "amountCents": 499,
+      "currency": "EUR",
+      "cycle": "monthly",
+      "nextChargeDate": "2026-12-08",
+      "startedOn": "2022-11-12",
+      "paymentMethod": "Visa",
+      "autoRenew": true,
+      "status": "active",
+      "url": "",
+      "notes": "",
+      "estimate": false,
+      "loose": false,
+      "everyMonths": null,
+      "trialEndsOn": null,
+      "noticeDays": null,
+      "yearlyOfferCents": null,
+      "priceHistory": [
+        {
+          "at": "2026-11-12T12:00:00.000Z",
+          "amountCents": 499,
+          "currency": "EUR"
+        }
+      ],
+      "invoice": null,
+      "cancelledOn": null,
+      "createdAt": "2026-11-12T12:53:31.232Z",
+      "updatedAt": "2026-11-12T12:55:16.156Z"
+    },
+    {
+      "id": "431ca449-4332-430e-badc-5cee461fb28e",
+      "name": "Sushi",
+      "provider": "Restaurante",
+      "categoryId": "5c785514-a16c-4359-acfa-120026b4db58",
+      "amountCents": 2500,
+      "currency": "EUR",
+      "cycle": "monthly",
+      "nextChargeDate": "2026-11-15",
+      "startedOn": "2026-09-15",
+      "paymentMethod": "Visa",
+      "autoRenew": true,
+      "status": "active",
+      "url": "",
+      "notes": "",
+      "estimate": true,
+      "loose": true,
+      "everyMonths": null,
+      "trialEndsOn": null,
+      "noticeDays": null,
+      "yearlyOfferCents": null,
+      "priceHistory": [
+        {
+          "at": "2026-11-12T12:00:00.000Z",
+          "amountCents": 2500,
+          "currency": "EUR"
+        }
+      ],
+      "invoice": null,
+      "cancelledOn": null,
+      "createdAt": "2026-11-12T12:55:16.156Z",
+      "updatedAt": "2026-11-13T08:15:31.533Z"
+    },
+    {
+      "id": "f7eebfb7-7690-40c9-8f8c-466a3e134754",
+      "name": "Fútbol",
+      "provider": "Pista",
+      "categoryId": "cat-salud",
+      "amountCents": 1600,
+      "currency": "EUR",
+      "cycle": "monthly",
+      "nextChargeDate": "2026-11-12",
+      "startedOn": "2026-11-12",
+      "paymentMethod": "Visa",
+      "autoRenew": true,
+      "status": "active",
+      "url": "",
+      "notes": "",
+      "estimate": true,
+      "loose": true,
+      "everyMonths": null,
+      "trialEndsOn": null,
+      "noticeDays": null,
+      "yearlyOfferCents": null,
+      "priceHistory": [
+        {
+          "at": "2026-11-12T12:00:00.000Z",
+          "amountCents": 1600,
+          "currency": "EUR"
+        }
+      ],
+      "invoice": null,
+      "cancelledOn": null,
+      "createdAt": "2026-11-12T14:00:37.166Z",
+      "updatedAt": "2026-11-12T14:00:37.166Z"
+    },
+    {
+      "id": "5b2c3bad-8f02-4ecb-8b89-7dae9efd5d53",
+      "name": "Cafés",
+      "provider": "Desayuno",
+      "categoryId": "5c785514-a16c-4359-acfa-120026b4db58",
+      "amountCents": 2200,
+      "currency": "EUR",
+      "cycle": "monthly",
+      "nextChargeDate": "2026-11-12",
+      "startedOn": "2026-11-12",
+      "paymentMethod": "Visa",
+      "autoRenew": true,
+      "status": "active",
+      "url": "",
+      "notes": "",
+      "estimate": true,
+      "loose": true,
+      "everyMonths": null,
+      "trialEndsOn": null,
+      "noticeDays": null,
+      "yearlyOfferCents": null,
+      "priceHistory": [
+        {
+          "at": "2026-11-12T12:00:00.000Z",
+          "amountCents": 2200,
+          "currency": "EUR"
+        }
+      ],
+      "invoice": null,
+      "cancelledOn": null,
+      "createdAt": "2026-11-12T17:36:29.865Z",
+      "updatedAt": "2026-11-12T17:36:29.865Z"
+    }
+  ],
+  "incomes": [
+    {
+      "id": "05ee4948-cb6b-40b4-b196-29b30a4a2a57",
+      "name": "Sueldo",
+      "amountCents": 90000,
+      "currency": "EUR",
+      "cycle": "monthly",
+      "everyMonths": null,
+      "nextDate": "2026-12-01",
+      "startedOn": "2026-10-29",
+      "status": "active",
+      "createdAt": "2026-11-12T13:43:46.901Z",
+      "updatedAt": "2026-11-12T13:43:46.901Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "a85013ad-d7c6-40e8-b303-67fe75794c0d",
+      "at": "2026-11-13T08:15:31.533Z",
+      "subscriptionId": "431ca449-4332-430e-badc-5cee461fb28e",
+      "type": "updated",
+      "detail": "Se actualizó Sushi."
+    },
+    {
+      "id": "ef33ccc4-ff7a-4899-986d-af415761b08a",
+      "subscriptionId": "5b2c3bad-8f02-4ecb-8b89-7dae9efd5d53",
+      "type": "created",
+      "at": "2026-11-12T17:36:29.865Z",
+      "detail": "Se dio de alta Cafés."
+    },
+    {
+      "id": "cb5b6f35-7cd7-455f-8229-deca666ffa22",
+      "subscriptionId": "f7eebfb7-7690-40c9-8f8c-466a3e134754",
+      "type": "created",
+      "at": "2026-11-12T14:00:37.166Z",
+      "detail": "Se dio de alta Fútbol."
+    },
+    {
+      "id": "e73c2038-c3e3-43af-8c98-b45a1cd3a7ed",
+      "subscriptionId": null,
+      "type": "created",
+      "at": "2026-11-12T13:43:46.901Z",
+      "detail": "Se dio de alta el ingreso Sueldo."
+    },
+    {
+      "id": "f1554acb-3532-4911-b449-5a9762cb0861",
+      "subscriptionId": null,
+      "type": "deleted",
+      "at": "2026-11-12T13:35:59.064Z",
+      "detail": "Se eliminó el ingreso Sueldo."
+    },
+    {
+      "id": "a97fca2c-1bc7-439e-a596-b142d5ee8035",
+      "subscriptionId": null,
+      "type": "created",
+      "at": "2026-11-12T13:35:49.575Z",
+      "detail": "Se dio de alta el ingreso Sueldo."
+    },
+    {
+      "id": "dd4e9cb2-776d-4004-aaf3-fbefe439588a",
+      "subscriptionId": "431ca449-4332-430e-badc-5cee461fb28e",
+      "type": "updated",
+      "at": "2026-11-12T13:06:38.501Z",
+      "detail": "Se actualizó Sushi."
+    },
+    {
+      "id": "cc2a9a40-d363-4e32-ad3d-48960f5fcb30",
+      "subscriptionId": null,
+      "type": "deleted",
+      "at": "2026-11-12T13:04:08.653Z",
+      "detail": "Se eliminó Sushi con la pareja."
+    },
+    {
+      "id": "c5da0a86-f347-4d48-9e5b-f112d86538aa",
+      "subscriptionId": "e9ceb001-6f2a-45e5-9a2c-92e2f34dd689",
+      "type": "created",
+      "at": "2026-11-12T13:03:25.303Z",
+      "detail": "Se dio de alta Sushi con la pareja."
+    },
+    {
+      "id": "570abd1e-8257-49f0-a345-3e8d99773202",
+      "subscriptionId": "431ca449-4332-430e-badc-5cee461fb28e",
+      "type": "created",
+      "at": "2026-11-12T12:55:16.156Z",
+      "detail": "Se dio de alta Sushi."
+    },
+    {
+      "id": "948919a3-3246-47d3-900c-2d40c509a152",
+      "subscriptionId": "682d3d34-533a-4f63-bedb-a50e0bb03325",
+      "type": "renewed",
+      "at": "2026-11-12T12:55:16.156Z",
+      "detail": "Amazon Prime se ha renovado. Próximo cargo el 2026-12-08."
+    },
+    {
+      "id": "df4633d2-6c0d-4d9f-8001-9e1c3f03d122",
+      "subscriptionId": "682d3d34-533a-4f63-bedb-a50e0bb03325",
+      "type": "created",
+      "at": "2026-11-12T12:53:31.233Z",
+      "detail": "Se dio de alta Amazon Prime."
+    },
+    {
+      "id": "1373344d-9162-4936-9577-152b9453739f",
+      "subscriptionId": null,
+      "type": "deleted",
+      "at": "2026-11-12T11:57:19.811Z",
+      "detail": "Se eliminó Spotify."
+    },
+    {
+      "id": "075fcdd9-1db4-46a2-8bbb-3e8767b5617a",
+      "subscriptionId": "6a73bfa3-514d-443d-8c16-798bf515fcba",
+      "type": "created",
+      "at": "2026-11-12T09:42:46.414Z",
+      "detail": "Se dio de alta Spotify."
+    }
+  ]
+}
